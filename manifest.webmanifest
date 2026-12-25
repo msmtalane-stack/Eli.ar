@@ -1,0 +1,9 @@
+{
+  "name":"ELI AR",
+  "short_name":"ELI AR",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#0b1220",
+  "theme_color":"#101827",
+  "description":"نمایش ویدئو روی تصویر دوربین در یک قاب واقعیت افزوده آزمایشی"
+}
